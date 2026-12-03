@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>老狼仙踪林_老狼仙踪林网站在线观看_51大豆视频内容社区</title>
+<meta name="description" content="老狼仙踪林官方网站，51大豆品牌旗下原创高清视频内容平台，深耕自然影像与在地文化，汇聚专业创作者，打造值得信赖的视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c3a2a'/%3E%3Cpath d='M18 44c8-18 20-24 28-26-4 12-10 22-24 28z' fill='%23e9b949'/%3E%3Ccircle cx='22' cy='20' r='5' fill='%237fc98a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green-deep:#1c3a2a;
+  --green-mid:#2f5c41;
+  --green-soft:#e8efe6;
+  --earth:#8a6b45;
+  --earth-light:#d8c7ae;
+  --amber:#e9b949;
+  --paper:#f6f4ec;
+  --ink:#1f2a22;
+  --ink-soft:#4f5f52;
+  --line:#d5ddd0;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(28,58,42,.10);
+  --stick-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick-h)}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.keyword{color:var(--green-mid);font-weight:700}
+
+/* ---------- sticky bar ---------- */
+.stick-top{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,var(--green-deep),var(--green-mid) 55%,#3d6f4f);
+  color:#f2f6ee;
+  font-size:13.5px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden}
+.notice .badge{
+  flex:0 0 auto;background:var(--amber);color:#241c05;font-weight:700;
+  padding:1px 9px;border-radius:20px;font-size:12px;letter-spacing:.5px;
+}
+.notice .roll{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice .roll b{color:var(--amber);font-weight:600}
+.notice .more{flex:0 0 auto;color:#cfe2cb;font-size:12.5px;border-bottom:1px dashed #a9c6a5}
+header.site{
+  background:rgba(246,244,236,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:22px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo .mark{width:42px;height:42px;flex:0 0 auto}
+.logo .txt strong{display:block;font-size:19px;letter-spacing:1px;color:var(--green-deep)}
+.logo .txt span{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:2.5px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:14.5px;color:var(--ink-soft);
+  transition:.2s;
+}
+nav.main a:hover{background:var(--green-soft);color:var(--green-deep)}
+.head-tools{display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:190px;padding:8px 34px 8px 13px;border:1px solid var(--line);border-radius:22px;
+  background:#fff;font-size:13.5px;outline:none;transition:.2s;color:var(--ink);
+}
+.search input:focus{border-color:var(--green-mid);width:230px;box-shadow:0 0 0 3px rgba(47,92,65,.10)}
+.search button{
+  position:absolute;right:4px;border:0;background:var(--green-mid);color:#fff;width:28px;height:28px;
+  border-radius:50%;display:grid;place-items:center;
+}
+.search button svg{width:14px;height:14px}
+.search-hint{
+  position:absolute;top:44px;left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);font-size:13px;color:var(--ink-soft);
+  padding:8px 12px;display:none;z-index:60;
+}
+.search-hint.on{display:block}
+.btn{
+  border:0;border-radius:22px;padding:9px 18px;font-size:14px;font-weight:600;
+  display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.btn-primary{background:var(--green-deep);color:#f4f8f1}
+.btn-primary:hover{background:var(--green-mid);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border:1px solid var(--green-mid);color:var(--green-deep)}
+.btn-ghost:hover{background:var(--green-soft)}
+.btn-amber{background:var(--amber);color:#2a2109}
+.btn-amber:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:40px;height:38px;place-items:center}
+.burger svg{width:20px;height:20px}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav ul{list-style:none;margin:0;padding:8px 0 16px}
+.mobile-nav a{display:block;padding:11px 20px;font-size:15px;color:var(--ink-soft);border-bottom:1px dashed #e7ece4}
+.mobile-nav a:last-child{border-bottom:0}
+
+/* ---------- hero ---------- */
+.hero{padding:52px 0 30px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(127,201,138,.20),rgba(127,201,138,0) 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;
+  color:var(--green-mid);font-weight:700;background:var(--green-soft);
+  padding:5px 13px;border-radius:20px;margin-bottom:18px;
+}
+.eyebrow i{width:6px;height:6px;background:var(--amber);border-radius:50%;display:block}
+h1.hero-title{
+  font-size:clamp(30px,4.4vw,50px);letter-spacing:1px;color:var(--green-deep);
+  margin-bottom:16px;line-height:1.22;
+}
+h1.hero-title em{font-style:normal;color:var(--earth);position:relative}
+h1.hero-title em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:8px;
+  background:rgba(233,185,73,.38);z-index:-1;border-radius:4px;
+}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:540px;margin-bottom:20px}
+.hero-intro{
+  font-size:14.5px;color:var(--ink-soft);background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--green-mid);border-radius:0 10px 10px 0;padding:14px 18px;
+  margin-bottom:22px;max-width:560px;
+}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:26px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:13px 14px}
+.stat b{display:block;font-size:22px;color:var(--green-deep);letter-spacing:.5px}
+.stat sup{font-size:12px;color:var(--earth);font-weight:600;margin-left:2px}
+.stat span{font-size:12px;color:var(--ink-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(28,58,42,.20);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual .tag-float{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:12px;
+  box-shadow:var(--shadow);padding:10px 16px;font-size:13px;color:var(--green-deep);
+  border:1px solid var(--line);display:flex;align-items:center;gap:9px;
+}
+.tag-float .dot{width:9px;height:9px;border-radius:50%;background:#e05c4a;box-shadow:0 0 0 4px rgba(224,92,74,.18)}
+.tag-float b{color:var(--earth)}
+
+/* ---------- section shell ---------- */
+section.block{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .left h2{font-size:clamp(22px,2.6vw,30px);color:var(--green-deep);letter-spacing:.5px}
+.sec-head .left p{margin-top:7px;font-size:14px;color:var(--ink-soft)}
+.sec-head .kicker{font-size:12px;letter-spacing:3px;color:var(--earth);font-weight:700;margin-bottom:6px}
+.alt-bg{background:linear-gradient(180deg,#eef3ea,#f6f4ec)}
+.dark-band{background:var(--green-deep);color:#eef3ea}
+.dark-band .sec-head .left h2{color:#fff}
+.dark-band .sec-head .left p{color:#b9cdb9}
+.dark-band .kicker{color:var(--amber)}
+
+/* ---------- feature focus ---------- */
+.focus-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:26px;align-items:stretch}
+.focus-main{
+  background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s;
+}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(28,58,42,.16)}
+.focus-main .cover{position:relative;aspect-ratio:16/9;overflow:hidden}
+.focus-main .cover svg{width:100%;height:100%}
+.play-pill{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--green-deep);
+  border-radius:20px;padding:6px 14px;font-size:12.5px;font-weight:700;display:flex;align-items:center;gap:7px;
+}
+.play-pill::before{content:"";width:0;height:0;border-left:9px solid var(--green-mid);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.focus-main .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:7px}
+.tag{font-size:11.5px;padding:2px 10px;border-radius:14px;background:var(--green-soft);color:var(--green-mid);font-weight:600}
+.tag.warm{background:#fbf0d8;color:#8a6b1b}
+.focus-main h3{font-size:20px;color:var(--green-deep)}
+.focus-main p{font-size:14px;color:var(--ink-soft)}
+.meta-row{display:flex;align-items:center;gap:14px;font-size:12.5px;color:#75857a;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.meta-row .author-mini{display:flex;align-items:center;gap:7px;color:var(--ink-soft);font-weight:600}
+.avatar{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:0 0 auto}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:18px;padding:5px 12px;font-size:12.5px;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.act:hover{border-color:var(--green-mid);color:var(--green-deep);background:var(--green-soft)}
+.act.liked{background:#fdeaea;border-color:#e9a4a0;color:#c2433a}
+.act.saved{background:#fbf3da;border-color:#e3c372;color:#8a6b1b}
+.act svg{width:13px;height:13px}
+.side-list{display:flex;flex-direction:column;gap:14px}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;
+  display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start;transition:.2s;
+}
+.side-item:hover{border-color:#a9c6a5;transform:translateX(3px)}
+.side-item h4{font-size:15px;color:var(--green-deep);margin-bottom:4px}
+.side-item p{font-size:12.8px;color:var(--ink-soft)}
+.side-item .no{font-size:22px;font-weight:800;color:#dbe5d8;line-height:1}
+
+/* ---------- video flow ---------- */
+.video-list{display:flex;flex-direction:column;gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.video-row{
+  display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;
+  padding:18px 20px;border-bottom:1px solid #eef2eb;transition:.2s;
+}
+.video-row:last-child{border-bottom:0}
+.video-row:hover{background:#f4f8f1}
+.video-row .idx{font-size:20px;font-weight:800;color:#c5d5c0;text-align:center}
+.video-row .info h4{font-size:16px;color:var(--green-deep);margin-bottom:4px}
+.video-row .info p{font-size:13px;color:var(--ink-soft);margin-bottom:7px}
+.video-row .info .tagrow{margin-bottom:0}
+.video-row .right{display:flex;flex-direction:column;gap:8px;align-items:flex-end;min-width:132px}
+.video-row .nums{font-size:12px;color:#849187;display:flex;gap:10px}
+.video-row .right .act{font-size:12px;padding:4px 11px}
+
+/* ---------- topics ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.topic-card .thumb{aspect-ratio:16/10;overflow:hidden}
+.topic-card .thumb svg{width:100%;height:100%}
+.topic-card .tc-body{padding:17px 19px 19px;display:flex;flex-direction:column;gap:9px;flex:1}
+.topic-card h3{font-size:17px;color:var(--green-deep)}
+.topic-card .desc{font-size:13px;color:var(--ink-soft)}
+.topic-card ul{list-style:none;margin:4px 0 0;padding:0;font-size:13px;color:var(--ink-soft)}
+.topic-card ul li{padding:6px 0 6px 16px;position:relative;border-top:1px dashed #e7ece4}
+.topic-card ul li:first-child{border-top:0}
+.topic-card ul li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.upd{font-size:11.5px;color:#6f8a74;background:var(--green-soft);border-radius:12px;padding:2px 9px;align-self:flex-start;font-weight:600}
+
+/* ---------- authors ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 19px;
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;transition:.25s;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3b7}
+.author-card .big-av{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff}
+.author-card h3{font-size:16px;color:var(--green-deep)}
+.author-card .field{font-size:12px;color:var(--green-mid);font-weight:600;background:var(--green-soft);padding:2px 10px;border-radius:12px}
+.author-card .bio{font-size:12.8px;color:var(--ink-soft);text-align:left}
+.author-card .mini-stats{display:flex;gap:14px;font-size:12px;color:#7a8a7f;border-top:1px dashed var(--line);padding-top:10px;width:100%;justify-content:center}
+.author-card .mini-stats b{color:var(--green-deep)}
+.author-card .act{width:100%;justify-content:center;margin-top:2px}
+
+/* ---------- comments ---------- */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+  display:flex;flex-direction:column;gap:9px;
+}
+.cmt .head{display:flex;align-items:center;gap:10px}
+.cmt .head .who{font-size:14px;font-weight:700;color:var(--green-deep)}
+.cmt .head .when{margin-left:auto;font-size:11.5px;color:#96a398}
+.cmt p{font-size:13.5px;color:var(--ink-soft)}
+.cmt .stars{color:var(--amber);font-size:13px;letter-spacing:2px}
+.cmt.quote{grid-column:1/-1;background:linear-gradient(120deg,#f3f8ef,#fbf7ec);border-left:5px solid var(--amber)}
+.cmt.quote p{font-size:15px;color:var(--green-deep);font-weight:500}
+.cmt .foot{display:flex;gap:14px;font-size:12px;color:#849187;align-items:center}
+.cmt .foot button{border:0;background:none;color:#849187;font-size:12px;padding:0;display:inline-flex;gap:4px;align-items:center}
+.cmt .foot button:hover{color:var(--green-mid)}
+
+/* ---------- story / dynamic ---------- */
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.story{
+  background:#fff;border-radius:16px;border:1px solid var(--line);padding:22px 20px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.story .date{font-size:12px;color:var(--earth);font-weight:700;letter-spacing:1px}
+.story h3{font-size:16.5px;color:var(--green-deep)}
+.story p{font-size:13.3px;color:var(--ink-soft)}
+.story a.more{font-size:13px;color:var(--green-mid);font-weight:600;margin-top:auto}
+
+/* ---------- faq ---------- */
+.faq-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:0;overflow:hidden;
+}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:15px 18px;font-size:14.5px;font-weight:600;color:var(--green-deep);
+  display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{
+  content:"+";width:20px;height:20px;flex:0 0 auto;border-radius:50%;background:var(--green-soft);
+  color:var(--green-mid);display:grid;place-items:center;font-size:15px;font-weight:700;
+}
+details.faq[open] summary::before{content:"−";background:var(--green-mid);color:#fff}
+details.faq .ans{padding:0 18px 16px 48px;font-size:13.5px;color:var(--ink-soft)}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:var(--green-deep);color:#c4d5c3;padding:52px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px}
+footer.site h4{color:#fff;font-size:15px;margin-bottom:14px;letter-spacing:.5px}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:13.5px}
+footer.site li{margin-bottom:9px}
+footer.site a:hover{color:var(--amber)}
+.foot-brand .logo .txt strong{color:#fff}
+.foot-brand .logo .txt span{color:#92ab92}
+.foot-brand p{font-size:13px;color:#9fb5a0;margin-top:14px;max-width:330px}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:38px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;font-size:12.5px;color:#92ab92;flex-wrap:wrap;
+}
+.foot-social{display:flex;gap:10px}
+.foot-social span{
+  width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.10);
+  display:grid;place-items:center;font-size:12px;color:#dfe9de;
+}
+
+/* ---------- misc ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--green-deep);
+  color:#f2f7ef;padding:11px 22px;border-radius:26px;font-size:14px;opacity:0;pointer-events:none;
+  transition:.3s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--green-mid);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--green-deep)}
+#toTop svg{width:18px;height:18px}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,24,.55);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;width:min(560px,100%);max-height:86vh;overflow:auto;padding:26px 26px 24px;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--green-deep);font-size:19px;margin-bottom:14px}
+.modal p{font-size:14px;color:var(--ink-soft);margin-bottom:14px}
+.modal .field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.modal label{font-size:13px;font-weight:600;color:var(--green-deep)}
+.modal input,.modal textarea{
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;outline:none;
+  background:#fbfcfa;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--green-mid)}
+.modal .close{float:right;border:0;background:var(--green-soft);color:var(--green-deep);width:32px;height:32px;border-radius:50%;font-size:16px}
+.share-list{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 4px}
+.share-list button{
+  border:1px solid var(--line);background:#fbfcfa;border-radius:10px;padding:10px 18px;font-size:13.5px;color:var(--ink-soft);
+}
+.share-list button:hover{border-color:var(--green-mid);color:var(--green-deep);background:var(--green-soft)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-visual{max-width:640px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main{display:none}
+  .burger{display:grid}
+  .search input{width:150px}
+  .search input:focus{width:180px}
+}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 32px)}
+  .head-bar{flex-wrap:wrap;gap:12px}
+  .head-tools{margin-left:auto}
+  .stats{grid-template-columns:1fr 1fr}
+  .topic-grid,.author-grid,.cmt-grid,.story-grid,.faq-wrap{grid-template-columns:1fr}
+  .video-row{grid-template-columns:38px 1fr;gap:12px}
+  .video-row .right{grid-column:2;align-items:flex-start;flex-direction:row;min-width:0;flex-wrap:wrap}
+  .foot-grid{grid-template-columns:1fr}
+  section.block{padding:42px 0}
+  .notice .more{display:none}
+  .tag-float{left:8px;bottom:10px;font-size:12px;padding:8px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="badge">官方发布</span>
+      <div class="roll"><b>12月1日</b> 更新：老狼仙踪林冬野影像企划上线，51大豆同步开放“林间漫步”投稿通道；新增 4K 高清正版片单与创作者扶持列表。</div>
+      <a class="more" href="#dynamics">查看全部动态</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap head-bar">
+      <a class="logo" href="#top" aria-label="老狼仙踪林首页">
+        <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="老狼仙踪林品牌标识：林间鹿角与叶片">
+          <rect width="64" height="64" rx="15" fill="#1c3a2a"/>
+          <path d="M16 46c9-20 22-26 32-29-4 13-12 24-27 31z" fill="#e9b949"/>
+          <circle cx="23" cy="20" r="5" fill="#7fc98a"/>
+          <path d="M36 44c2-6 6-9 11-10-2 6-5 9-11 10z" fill="#d8c7ae"/>
+        </svg>
+        <span class="txt"><strong>老狼仙踪林</strong><span>51大豆 · 官方网站</span></span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <ul>
+          <li><a href="#studio">品牌首屏</a></li>
+          <li><a href="#videos">精选视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#dynamics">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input type="search" id="siteSearch" placeholder="搜索 老狼仙踪林 视频" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn btn-amber" data-open="submitModal" type="button">投稿入口</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#1c3a2a" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#studio">品牌首屏</a></li>
+        <li><a href="#videos">精选视频</a></li>
+        <li><a href="#topics">专题企划</a></li>
+        <li><a href="#authors">创作者</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+        <li><a href="#dynamics">企业动态</a></li>
+        <li><a href="#faq">帮助中心</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="studio" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>老狼仙踪林 · 企业官方网站</span>
+        <h1 class="hero-title" id="heroTitle">老狼仙踪林网站在线观看<em>51大豆</em>原创高清影像平台</h1>
+        <p class="hero-lead">在森林与城市之间，记录真实而温暖的光。<b>老狼仙踪林</b>是51大豆品牌旗下的原创视频内容平台，以自然影像、在地文化与生活方式为核心，持续为创作者与企业搭建高品质内容生态。</p>
+        <div class="hero-intro">
+          作为深耕自然影像垂直领域的品牌官方网站，老狼仙踪林以正版高清片源、专业创作者社区和稳定的内容运营体系，为用户提供值得信赖的在线观看体验。从林间徒步到城市探索，从手作记录到人物访谈，平台以匠心呈现每一段影像，陪伴用户成长。
+        </div>
+        <div class="stats" aria-label="平台核心数据">
+          <div class="stat"><b data-count="1286">0</b><sup>+</sup><span>原创高清片单</span></div>
+          <div class="stat"><b data-count="47">0</b><sup>万</sup><span>注册创作者</span></div>
+          <div class="stat"><b data-count="98">0</b><sup>%</sup><span>用户好评口碑</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">进入精选视频</a>
+          <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">成为创作者</button>
+          <button class="btn btn-ghost" type="button" data-open="shareModal">分享官网</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 720 460" role="img" aria-label="老狼仙踪林首屏主视觉：晨雾森林小径与远处鹿影">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#dfeadd"/>
+                <stop offset="1" stop-color="#b9cbb2"/>
+              </linearGradient>
+              <linearGradient id="path" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e3d6bd"/>
+                <stop offset="1" stop-color="#a98e63"/>
+              </linearGradient>
+              <linearGradient id="tree1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#24503a"/>
+                <stop offset="1" stop-color="#143024"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="460" fill="url(#sky)"/>
+            <circle cx="560" cy="96" r="52" fill="#f3e2b0" opacity=".85"/>
+            <path d="M0 300c90-40 150-20 210-46s140-58 230-34 170 60 280 38v202H0z" fill="#8fae87"/>
+            <path d="M0 356c110-26 180-6 250-28s150-40 240-16 160 48 230 32v116H0z" fill="#6b9068"/>
+            <path d="M330 460c-10-72 22-118 46-150 22-28 32-44 30-58 40 26 26 62 6 92-26 40-20 78-8 116z" fill="url(#path)" opacity=".95"/>
+            <g fill="url(#tree1)">
+              <path d="M92 300l30-150 30 150z"/>
+              <path d="M72 330l50-120 50 120z" opacity=".9"/>
+              <path d="M168 312l24-120 24 120z"/>
+              <path d="M566 306l26-132 26 132z"/>
+              <path d="M612 330l34-140 34 140z" opacity=".92"/>
+            </g>
+            <path d="M470 320c2-8 6-14 12-17 5 4 7 10 6 17-6 3-12 3-18 0z" fill="#3a5a44"/>
+            <path d="M476 303l-8-18 4-1 7 14 7-14 4 1-8 18z" fill="#2a4634"/>
+            <g opacity=".5" fill="#fff">
+              <ellipse cx="200" cy="240" rx="90" ry="12"/>
+              <ellipse cx="520" cy="268" rx="70" ry="9"/>
+            </g>
+            <rect x="24" y="24" width="152" height="30" rx="15" fill="#ffffff" opacity=".82"/>
+            <text x="42" y="44" font-family="sans-serif" font-size="14" fill="#1c3a2a" font-weight="700">FOREST · 4K</text>
+          </svg>
+        </div>
+        <div class="tag-float"><span class="dot"></span>正在更新 · <b>冬野影像企划</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS + VIDEO LIST -->
+  <section class="block alt-bg" id="videos" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">CURATED · 精选</div>
+          <h2 id="videoTitle">老狼仙踪林精选视频 · 值得反复观看的精品内容</h2>
+          <p>以内容入口为线索，老狼仙踪林官方网站每周更新重点影像与文字索引，兼顾深度与可看性。</p>
+        </div>
+        <a class="btn btn-ghost" href="#topics">查看全部专题</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="老狼仙踪林重点视频封面：清晨溪谷薄雾与苔石水流的自然影像">
+              <defs>
+                <linearGradient id="cv1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#cfe1cf"/>
+                  <stop offset="1" stop-color="#7f9d7e"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#cv1)"/>
+              <path d="M0 210c80-20 140 8 210-8s120-44 200-30 140 44 230 24v164H0z" fill="#4d7452" opacity=".85"/>
+              <path d="M0 262c96-18 150 10 236-6s150-30 224-12 100 26 180 16v100H0z" fill="#2f5140"/>
+              <path d="M120 360c30-70 66-96 118-108 40-9 60-18 74-34 20 26 8 46-18 62-50 30-64 50-82 80z" fill="#bcd8c6" opacity=".9"/>
+              <circle cx="512" cy="86" r="34" fill="#f4e6bd" opacity=".8"/>
+              <g fill="#e9f3e6" opacity=".7">
+                <ellipse cx="180" cy="140" rx="110" ry="16"/>
+                <ellipse cx="440" cy="170" rx="90" ry="13"/>
+              </g>
+              <rect x="20" y="20" width="120" height="28" rx="14" fill="#1c3a2a" opacity=".78"/>
+              <text x="36" y="39" font-family="sans-serif" font-size="13" fill="#fff" font-weight="700">正版高清</text>
+            </svg>
+            <span class="play-pill">正片 18:42</span>
+          </div>
+          <div class="body">
+            <div class="tagrow">
+              <span class="tag">自然影像</span><span class="tag">4K 高清</span><span class="tag warm">官方发布</span>
+            </div>
+            <h3>一条溪谷的四季：老狼仙踪林年度自然影像纪录</h3>
+            <p>摄制组用一年时间驻守同一处溪谷，记录苔石、薄雾与鹿群的日常。从春汛到冬季封冻，镜头不打扰、不摆拍，以专业影像呈现自然本身的节奏，也让老狼仙踪林网站在线观看体验更具沉浸感。</p>
+            <div class="meta-row">
+              <span class="author-mini"><span class="avatar" style="background:#3d6f4f">林</span>林屿记录</span>
+              <span>播放 86.4万</span>
+              <span>点赞 5.2万</span>
+              <span>收藏 1.8万</span>
+            </div>
+            <div class="actions">
+              <button class="act" type="button" data-like><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10v10H4V10zM7 10l4-7a2 2 0 013 2l-2 5h7a2 2 0 012 2l-2 7a2 2 0 01-2 1H7z"/></svg>点赞 <b class="n">5.2万</b></button>
+              <button class="act" type="button" data-save><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>收藏</button>
+              <button class="act" type="button" data-open="shareModal">分享</button>
+              <button class="act" type="button" data-open="commentModal">展开评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="side-list">
+          <article class="side-item">
+            <div>
+              <h4>林间漫步：十分钟正念徒步影像</h4>
+              <p>跟随创作者走进晨雾林道，用呼吸与脚步丈量时间，适合午休间隙观看。</p>
+            </div>
+            <span class="no">01</span>
+          </article>
+          <article class="side-item">
+            <div>
+              <h4>在地手作：从原木到一只木勺</h4>
+              <p>手作人全程记录选料、刨削、打磨到上油的过程，慢镜头呈现木纹。</p>
+            </div>
+            <span class="no">02</span>
+          </article>
+          <article class="side-item">
+            <div>
+              <h4>城市边缘的自然观察笔记</h4>
+              <p>在城市与郊野交界处寻找鸟类与溪流，探索日常里的自然切片。</p>
+            </div>
+            <span class="no">03</span>
+          </article>
+          <article class="side-item">
+            <div>
+              <h4>访谈：影像创作者的十年守林日记</h4>
+              <p>对话长期驻林拍摄的创作者，聊设备、耐心与创作观念的转变。</p>
+            </div>
+            <span class="no">04</span>
+          </article>
+          <article class="side-item">
+            <div>
+              <h4>冬日林场：雪后第一缕光的拍摄攻略</h4>
+              <p>从机位选择到参数设置，一份可执行的冬季自然影像拍摄清单。</p>
+            </div>
+            <span class="no">05</span>
+          </article>
+        </div>
+      </div>
+
+      <div style="margin-top:30px">
+        <div class="video-list" id="videoList">
+          <article class="video-row">
+            <div class="idx">01</div>
+            <div class="info">
+              <h4>雾中林地延时：48小时轻装拍摄实录</h4>
+              <p>创作者分享延时拍摄的器材清单与守候经验，含真实失败片段复盘。</p>
+              <div class="tagrow"><span class="tag">创作幕后</span><span class="tag">教程干货</span><span class="tag warm">编辑推荐</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>播放 42.6万</span><span>赞 3.1万</span></div>
+              <button class="act" type="button" data-save>收藏</button>
+            </div>
+          </article>
+          <article class="video-row">
+            <div class="idx">02</div>
+            <div class="info">
+              <h4>老狼仙踪林创作者社区季度精选：30位作者的林间切片</h4>
+              <p>从投稿中精选30段影像，呈现真实、多元的社区创作面貌。</p>
+              <div class="tagrow"><span class="tag">社区共创</span><span class="tag">兴趣同好</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>播放 38.2万</span><span>赞 2.7万</span></div>
+              <button class="act" type="button" data-save>收藏</button>
+            </div>
+          </article>
+          <article class="video-row">
+            <div class="idx">03</div>
+            <div class="info">
+              <h4>溪流白噪音：一小时纯自然声影像陪伴</h4>
+              <p>专注与睡眠场景适用的高清自然声影像，源自长期驻点收音。</p>
+              <div class="tagrow"><span class="tag">治愈影像</span><span class="tag">4K 高清</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>播放 65.1万</span><span>赞 4.4万</span></div>
+              <button class="act" type="button" data-save>收藏</button>
+            </div>
+          </article>
+          <article class="video-row">
+            <div class="idx">04</div>
+            <div class="info">
+              <h4>野外拍摄安全指南：装备、路线与应急清单</h4>
+              <p>行业观察与实用技巧结合，帮助创作者安全、专业地完成外景拍摄。</p>
+              <div class="tagrow"><span class="tag">实用技巧</span><span class="tag">户外活动</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>播放 21.9万</span><span>赞 1.5万</span></div>
+              <button class="act" type="button" data-save>收藏</button>
+            </div>
+          </article>
+          <article class="video-row">
+            <div class="idx">05</div>
+            <div class="info">
+              <h4>人物访谈：把一整座山的安静剪进片子</h4>
+              <p>剪辑师谈节奏、留白与声音设计，呈现自然影像的幕后方法论。</p>
+              <div class="tagrow"><span class="tag">人物访谈</span><span class="tag">创作幕后</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>播放 18.3万</span><span>赞 1.2万</span></div>
+              <button class="act" type="button" data-save>收藏</button>
+            </div>
+          </article>
+          <article class="video-row">
+            <div class="idx">06</div>
+            <div class="info">
+              <h4>冬季林场短片比赛报名开启：主题「冷与暖」</h4>
+              <p>面向全站创作者的季度比赛，支持原创投稿、投票与官方推荐位。</p>
+              <div class="tagrow"><span class="tag warm">比赛报名</span><span class="tag">官方发布</span></div>
+            </div>
+            <div class="right">
+              <div class="nums"><span>报名 2,318</span><span>投票 9.7万</span></div>
+              <button class="act" type="button" data-open="submitModal">报名投稿</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="block" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">PROGRAMS · 企划</div>
+          <h2 id="topicTitle">专题企划与品牌故事：老狼仙踪林的内容生态</h2>
+          <p>以企划方式组织内容，让创作者、品牌与用户在同一主题下持续对话，形成稳定而有温度的内容生态。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 300" role="img" aria-label="专题企划配图：冬季林场雪后晨光与树影">
+              <rect width="480" height="300" fill="#dbe6da"/>
+              <circle cx="356" cy="72" r="40" fill="#f6e8bf"/>
+              <path d="M0 196c70-16 120 6 180-8s110-34 170-16 90 32 130 18v110H0z" fill="#ecf1e8"/>
+              <g fill="#2f5140">
+                <path d="M70 220l22-104 22 104z"/>
+                <path d="M120 228l30-138 30 138z" opacity=".9"/>
+                <path d="M370 222l24-112 24 112z"/>
+              </g>
+              <path d="M200 300c14-56 34-76 60-88 18-8 26-16 30-28 12 18 4 34-14 46-30 20-36 40-46 70z" fill="#cfdccb"/>
+              <rect x="18" y="18" width="112" height="26" rx="13" fill="#1c3a2a" opacity=".8"/>
+              <text x="34" y="36" font-family="sans-serif" font-size="12" fill="#fff" font-weight="700">冬野企划</text>
+            </svg>
+          </div>
+          <div class="tc-body">
+            <span class="upd">更新中 · 第 3 期</span>
+            <h3>冬野影像企划：把寒冷拍出温度</h3>
+            <p class="desc">围绕冬季自然影像展开的季度企划，鼓励创作者用镜头记录冷冽中的暖意。</p>
+            <ul>
+              <li>雪后林道取景与曝光控制实操</li>
+              <li>冬野短片比赛获奖作品展映</li>
+              <li>创作者连麦：冬季拍摄避坑清单</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic-card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 300" role="img" aria-label="专题企划配图：手作木勺与工作台上的工具">
+              <rect width="480" height="300" fill="#efe4cf"/>
+              <rect y="188" width="480" height="112" fill="#c9a878"/>
+              <path d="M110 178c0-30 26-52 62-52s62 22 62 52c0 20-24 34-62 34s-62-14-62-34z" fill="#8a6b45"/>
+              <rect x="160" y="60" width="18" height="86" rx="8" fill="#a98e63"/>
+              <path d="M96 110l70-56 16 20-70 56z" fill="#6e7f6b"/>
+              <rect x="300" y="150" width="120" height="16" rx="8" fill="#6e7f6b" transform="rotate(-12 360 158)"/>
+              <circle cx="392" cy="88" r="26" fill="#e9b949" opacity=".8"/>
+              <text x="28" y="278" font-family="sans-serif" font-size="13" fill="#5c4527" font-weight="700">手作 · 职人</text>
+            </svg>
+          </div>
+          <div class="tc-body">
+            <span class="upd">更新中 · 第 2 期</span>
+            <h3>在地手作：慢工出细活的影像志</h3>
+            <p class="desc">走进手作人工作台，记录原木、陶土与织物在时间中成形，呈现匠心与耐心。</p>
+            <ul>
+              <li>从原木到木勺的十二道工序</li>
+              <li>陶艺拉坯的力与呼吸</li>
+              <li>手作坊主的一天纪实</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic-card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 300" role="img" aria-label="专题企划配图：城市边缘的鸟群与电线杆剪影">
+              <rect width="480" height="300" fill="#cfdae2"/>
+              <circle cx="88" cy="74" r="34" fill="#f2dcae"/>
+              <path d="M0 230h480v70H0z" fill="#7d9a86"/>
+              <g stroke="#3d5a6a" stroke-width="5" fill="none">
+                <path d="M240 230V96"/><path d="M196 118h88"/>
+              </g>
+              <g fill="#3d5a6a">
+                <path d="M200 118c-8-6-16-6-22 0 8 4 14 4 22 0z"/>
+                <path d="M262 118c-8-6-16-6-22 0 8 4 14 4 22 0z"/>
+                <path d="M330 150c-8-6-16-6-22 0 8 4 14 4 22 0z"/>
+              </g>
+              <path d="M0 250c60-16 110-2 160-14s110-20 170-6 100 18 150 12v58H0z" fill="#5e7d68"/>
+              <text x="28" y="278" font-family="sans-serif" font-size="13" fill="#23402f" font-weight="700">城市探索 · 自然观察</text>
+            </svg>
+          </div>
+          <div class="tc-body">
+            <span class="upd">已完结 · 共 6 期</span>
+            <h3>城市边缘：日常里的自然观察</h3>
+            <p class="desc">不必远行，在城市与郊野的交界处寻找微小生态，记录身边真实的自然。</p>
+            <ul>
+              <li>清晨六点的鸟鸣地图</li>
+              <li>高架桥下的野草观察</li>
+              <li>一条河的城市记忆</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORS -->
+  <section class="block alt-bg" id="authors" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">CREATORS · 创作者</div>
+          <h2 id="authorTitle">老狼仙踪林创作者矩阵 · 专业而真实的表达者</h2>
+          <p>平台持续运营并扶持原创作者，形成多元、包容的创作者社区。以下为官方推荐创作者，点击可查看档案。</p>
+        </div>
+        <button class="btn btn-primary" type="button" data-open="submitModal">申请入驻</button>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="big-av" style="background:linear-gradient(135deg,#2f5c41,#6f9a72)">林</div>
+          <h3>林屿记录</h3>
+          <span class="field">自然影像 · 纪录片</span>
+          <p class="bio">长期驻守林区拍摄的纪录片创作者，擅长长时段观察与自然声收音。坚持不打扰、不摆拍，作品多次入选平台年度精选，是社区里最值得信赖的自然影像作者之一。</p>
+          <div class="mini-stats"><span>作品 <b>126</b></span><span>粉丝 <b>18.6万</b></span></div>
+          <button class="act" type="button" data-author="林屿记录|自然影像创作者，驻林拍摄九年，代表作《溪谷四季》。|126 部作品 · 18.6 万粉丝|擅长长时段自然观察与现场收音，主张用耐心换取真实的画面。">查看档案</button>
+        </article>
+        <article class="author-card">
+          <div class="big-av" style="background:linear-gradient(135deg,#8a6b45,#c9a878)">木</div>
+          <h3>木勺手记</h3>
+          <span class="field">手作 · 生活方式</span>
+          <p class="bio">手作工作室主理人，记录木工、陶艺与日常器物制作。视频节奏舒缓，注重工序细节与工具讲解，帮助许多新手完成第一件手工作品，是平台生活方式内容的代表作者。</p>
+          <div class="mini-stats"><span>作品 <b>89</b></span><span>粉丝 <b>12.4万</b></span></div>
+          <button class="act" type="button" data-author="木勺手记|手作工作室主理人，专注木工与器物记录。|89 部作品 · 12.4 万粉丝|视频以工序拆解见长，强调可复现的动手过程与器物背后的人情。">查看档案</button>
+        </article>
+        <article class="author-card">
+          <div class="big-av" style="background:linear-gradient(135deg,#3d5a6a,#7d9a86)">城</div>
+          <h3>城市边缘观察</h3>
+          <span class="field">城市探索 · 自然观察</span>
+          <p class="bio">关注城市与郊野交界处的生态细节，擅长把专业知识讲得轻。她的镜头里有鸟群、野草与旧桥，也有通勤路上的微光，让自然观察成为普通人可参与的生活方式。</p>
+          <div class="mini-stats"><span>作品 <b>73</b></span><span>粉丝 <b>9.8万</b></span></div>
+          <button class="act" type="button" data-author="城市边缘观察|城市生态观察者，自然科普视频作者。|73 部作品 · 9.8 万粉丝|以轻量科普与实地观察结合，鼓励普通人在通勤路上开始自然观察。">查看档案</button>
+        </article>
+        <article class="author-card">
+          <div class="big-av" style="background:linear-gradient(135deg,#b3702e,#e9b949)">影</div>
+          <h3>剪辑师老周</h3>
+          <span class="field">创作幕后 · 教程</span>
+          <p class="bio">十年剪辑经验的幕后作者，专注影像节奏、声音设计与调色方法。他习惯把复杂流程拆成可执行步骤，更新稳定、讲解清晰，是许多创作者入门剪辑时的第一位老师。</p>
+          <div class="mini-stats"><span>作品 <b>164</b></span><span>粉丝 <b>21.2万</b></span></div>
+          <button class="act" type="button" data-author="剪辑师老周|十年剪辑师，影像节奏与声音设计教学作者。|164 部作品 · 21.2 万粉丝|擅长把剪辑流程拆解为可操作步骤，强调留白与声音叙事。">查看档案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="block" id="reviews" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">VOICES · 口碑</div>
+          <h2 id="reviewTitle">用户评价 · 老狼仙踪林的口碑来自真实观看</h2>
+          <p>来自社区用户的短评与引用摘录，覆盖画质、内容、创作者与使用体验等不同维度。</p>
+        </div>
+        <div class="tagrow"><span class="tag warm">综合评分 4.9 / 5</span><span class="tag">共 12,846 条评价</span></div>
+      </div>
+      <div class="cmt-grid">
+        <article class="cmt quote">
+          <p>“我是为了看溪谷四季来的，后来留在这里看了一整年的自然影像。老狼仙踪林网站在线观看最打动我的，是它不急着让你兴奋，而是让你安静下来。”</p>
+          <div class="head"><span class="avatar" style="background:#3d6f4f">夏</span><span class="who">夏至未至</span><span class="when">两天前</span></div>
+        </article>
+        <article class="cmt">
+          <div class="head"><span class="avatar" style="background:#8a6b45">木</span><span class="who">木头人阿哲</span><span class="when">三天前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>画质确实高清，4K 片源在手机上也很细腻。手作系列工序讲得清楚，跟着做完了第一只木勺。</p>
+          <div class="foot"><button type="button" data-like-mini>有用 36</button><button type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="head"><span class="avatar" style="background:#3d5a6a">城</span><span class="who">桥下听风</span><span class="when">五天前</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>城市边缘那组观察视频很好，但更新频率希望再快一点，等新片有点久。</p>
+          <div class="foot"><button type="button" data-like-mini>有用 21</button><button type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="head"><span class="avatar" style="background:#b3702e">剪</span><span class="who">小满剪辑中</span><span class="when">一周前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>老周的教程救了我，声音设计那期反复看了三遍，节奏终于不再乱了。希望多出一点调色实操。</p>
+          <div class="foot"><button type="button" data-like-mini>有用 58</button><button type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="head"><span class="avatar" style="background:#6f9a72">半</span><span class="who">半山腰的猫</span><span class="when">一周前</span></div>
+          <p>作为长期用户，最满意的是没有乱七八糟的弹窗，观看体验干净，收藏和点赞也很顺手，老狼仙踪林是真的在认真做内容。</p>
+          <div class="foot"><button type="button" data-like-mini>有用 44</button><button type="button">回复</button></div>
+        </article>
+        <article class="cmt">
+          <div class="head"><span class="avatar" style="background:#7d9a86">远</span><span class="who">远山有雾</span><span class="when">两周前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>投稿后被编辑推荐了一次，收到很多认真的评论，这种社区氛围很难得。</p>
+          <div class="foot"><button type="button" data-like-mini>有用 33</button><button type="button">回复</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DYNAMICS + STORY -->
+  <section class="block alt-bg" id="dynamics" aria-labelledby="dynamicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">NEWS · 动态</div>
+          <h2 id="dynamicTitle">企业动态与内容更新 · 老狼仙踪林持续运营中</h2>
+          <p>官方发布的品牌资讯、片单更新与社区活动，均可在此查阅。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-open="shareModal">订阅更新提醒</button>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <span class="date">2026 / 12 / 01</span>
+          <h3>冬野影像企划第三期上线</h3>
+          <p>新增 46 部冬季自然影像，含 4K 高清正版片单与拍摄攻略专栏，企划专区同步开放投票。</p>
+          <a class="more" href="#topics">查看企划 →</a>
+        </article>
+        <article class="story">
+          <span class="date">2026 / 11 / 24</span>
+          <h3>创作者扶持计划名单公布</h3>
+          <p>本季度共 30 位创作者获得官方推荐位与设备支持，涵盖自然影像、手作与城市探索方向。</p>
+          <a class="more" href="#authors">查看名单 →</a>
+        </article>
+        <article class="story">
+          <span class="date">2026 / 11 / 12</span>
+          <h3>冬季林场短片比赛报名开启</h3>
+          <p>主题「冷与暖」，支持原创投稿、社区投票与官方展映，报名通道开放至 12 月 20 日。</p>
+          <a class="more" href="#videos">立即报名 →</a>
+        </article>
+      </div>
+      <div style="margin-top:26px;display:grid;grid-template-columns:1.4fr 1fr;gap:22px" class="story-split">
+        <article class="story" style="grid-column:auto">
+          <span class="date">品牌故事</span>
+          <h3>从一片林子开始：老狼仙踪林的十年</h3>
+          <p>最初只是一台相机和一条常走的林道，后来有了第一批投稿者，再后来有了51大豆的内容社区。我们始终相信，真实与温暖本身就是力量，而持续的记录与陪伴，是品牌最值得投入的事。今天，老狼仙踪林官方网站仍在稳定更新，以匠心打磨每一部原创影像，承担应有的社会责任，让优质内容被更多人看见。</p>
+        </article>
+        <article class="story">
+          <span class="date">合作与共创</span>
+          <h3>合作品牌与机构</h3>
+          <p>自然影像基金、在地手作联盟、城市生态观察站、青年影像计划。我们与伙伴共同发起比赛、展映与公益拍摄，持续扩大内容影响力。</p>
+          <a class="more" href="#contact">洽谈合作 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + CONTACT -->
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="left">
+          <div class="kicker">HELP · 帮助</div>
+          <h2 id="faqTitle">常见问题 · 关于老狼仙踪林官方网站</h2>
+          <p>观看、投稿、版权与账号相关问题，可在此快速找到答案。</p>
+        </div>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq" open>
+          <summary>如何在线观看老狼仙踪林的高清视频？</summary>
+          <div class="ans">在本页进入“精选视频”区域即可直接浏览片单，所有片源均为平台正版收录，支持高清与 4K 画质切换，无需额外安装插件。</div>
+        </details>
+        <details class="faq">
+          <summary>投稿需要满足哪些条件？</summary>
+          <div class="ans">需为本人原创作品，画质清晰、内容健康，建议附上拍摄说明。通过页面“投稿入口”提交后，编辑将在 5 个工作日内反馈审核结果。</div>
+        </details>
+        <details class="faq">
+          <summary>平台的内容方向有哪些？</summary>
+          <div class="ans">围绕自然影像、在地文化、生活方式与创作幕后四大方向，涵盖城市探索、手作、人物访谈、知识科普等题材，鼓励多元表达。</div>
+        </details>
+        <details class="faq">
+          <summary>比赛如何报名与投票？</summary>
+          <div class="ans">在比赛专题页点击“报名投稿”填写信息并上传作品即可，社区用户可在展映专区参与投票，每人每日限投 3 票。</div>
+        </details>
+        <details class="faq">
+          <summary>作品版权归谁所有？</summary>
+          <div class="ans">著作权归创作者本人所有，平台仅在授权范围内进行展示与推荐。如需转载或商用，须取得创作者与平台双方书面许可。</div>
+        </details>
+        <details class="faq">
+          <summary>是否支持下载已发布的片源？</summary>
+          <div class="ans">官方精选片单提供授权范围内的下载入口，具体以片源页标注为准；未标注的内容仅支持在线观看，请勿擅自录制传播。</div>
+        </details>
+        <details class="faq">
+          <summary>账号或观看遇到问题怎么办？</summary>
+          <div class="ans">可在“联系与投稿”区域提交反馈，或发送邮件至官方支持邮箱，我们会在工作时间内尽快处理。</div>
+        </details>
+        <details class="faq">
+          <summary>如何联系品牌合作？</summary>
+          <div class="ans">品牌联名、展映合作与内容共建，请通过合作邮箱沟通，附上项目简介与时间计划，我们会在 3 个工作日内回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block dark-band" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap" style="display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:center" class="contact-split">
+      <div>
+        <div class="kicker" style="color:var(--amber)">JOIN · 投稿与联系</div>
+        <h2 id="contactTitle" style="font-size:clamp(22px,2.6vw,30px);margin:8px 0 14px;color:#fff">把你的影像，放进老狼仙踪林</h2>
+        <p style="color:#b9cdb9;font-size:14.5px;max-width:560px">我们欢迎真实的记录、耐心的观察与有创意的表达。无论是自然影像、城市探索还是手作日常，都值得被认真对待。51大豆内容生态为原创作者提供推荐位、比赛机会与成长路径。</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+          <button class="btn btn-amber" type="button" data-open="submitModal">立即投稿</button>
+          <button class="btn btn-ghost" style="border-color:#8fae87;color:#dcead9" type="button" data-open="shareModal">分享官网</button>
+          <button class="btn btn-ghost" style="border-color:#8fae87;color:#dcead9" type="button" data-open="reportModal">反馈问题</button>
+        </div>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:24px 24px 20px">
+        <h3 style="color:#fff;font-size:16px;margin-bottom:14px">官方联系渠道</h3>
+        <ul style="list-style:none;padding:0;margin:0;font-size:14px;color:#c4d5c3;line-height:2.2">
+          <li>投稿与内容合作：creator@laolang.example</li>
+          <li>品牌与展映合作：brand@laolang.example</li>
+          <li>用户支持：support@laolang.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="老狼仙踪林页脚标识">
+            <rect width="64" height="64" rx="15" fill="#2f5c41"/>
+            <path d="M16 46c9-20 22-26 32-29-4 13-12 24-27 31z" fill="#e9b949"/>
+            <circle cx="23" cy="20" r="5" fill="#a9d6a8"/>
+          </svg>
+          <span class="txt"><strong>老狼仙踪林</strong><span>51大豆 · 官方网站</span></span>
+        </div>
+        <p>老狼仙踪林官方网站，51大豆品牌旗下原创视频内容平台。深耕自然影像与在地文化，以正版高清内容、专业创作者社区与持续运营，为用户提供值得信赖的在线观看体验。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精选视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#dynamics">品牌故事</a></li>
+          <li><a href="#dynamics">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#contact">合作与投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与支持</h4>
+        <ul>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#videos">比赛报名</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#faq">版权说明</a></li>
+        </ul>
+        <div class="foot-social" style="margin-top:14px">
+          <span>微</span><span>博</span><span>豆</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 老狼仙踪林 · 51大豆 官方网站 | 版权所有 | 持续运营中</span>
+      <span>备案号：审字示例 2026-0000 号 · 内容均为原创或已获授权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享老狼仙踪林官方网站</h3>
+    <p>把喜欢的片单与专题分享给朋友，一起进入林间影像的世界。</p>
+    <div class="share-list">
+      <button type="button" data-copy>复制链接</button>
+      <button type="button" data-share-toast="微信">微信</button>
+      <button type="button" data-share-toast="微博">微博</button>
+      <button type="button" data-share-toast="QQ">QQ</button>
+    </div>
+    <p style="font-size:12.5px;color:#849187;margin-top:12px">分享内容均为平台正版高清片源，请勿用于商业传播。</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">创作者投稿入口</h3>
+    <p>填写作品信息，编辑将在 5 个工作日内审核。请确保作品为本人原创。</p>
+    <form id="submitForm">
+      <div class="field"><label for="sName">作者昵称</label><input id="sName" required placeholder="例如：林屿记录"></div>
+      <div class="field"><label for="sTitle">作品标题</label><input id="sTitle" required placeholder="例如：雾中林地延时"></div>
+      <div class="field"><label for="sTopic">内容方向</label><input id="sTopic" placeholder="自然影像 / 手作 / 城市探索"></div>
+      <div class="field"><label for="sDesc">作品简介</label><textarea id="sDesc" rows="3" placeholder="简要说明拍摄背景与内容亮点"></textarea></div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交审核</button>
+    </form>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="commentTitle">展开评论 · 溪谷的四季</h3>
+    <div id="commentList" style="display:flex;flex-direction:column;gap:12px">
+      <div class="cmt"><div class="head"><span class="avatar" style="background:#3d6f4f">青</span><span class="who">青苔与石</span><span class="when">2 小时前</span></div><p>声音做得太好了，戴耳机看像真的站在溪边。</p></div>
+      <div class="cmt"><div class="head"><span class="avatar" style="background:#8a6b45">慢</span><span class="who">慢速生活</span><span class="when">5 小时前</span></div><p>请问冬季那段是用什么焦段拍的？想学着拍一期。</p></div>
+    </div>
+    <form id="commentForm" style="margin-top:16px;display:flex;gap:10px">
+      <input id="newComment" placeholder="写下你的评论…" style="flex:1;border:1px solid #d5ddd0;border-radius:10px;padding:10px 12px;font:inherit;outline:none">
+      <button class="btn btn-primary" type="submit">发布</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者档案弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorModalTitle">创作者档案</h3>
+    <p id="authorMain" style="font-weight:600;color:#1c3a2a"></p>
+    <p id="authorStats" style="font-size:13px;color:#8a6b45"></p>
+    <p id="authorBio"></p>
+    <button class="btn btn-ghost" type="button" data-close>关闭档案</button>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>观看异常、内容建议或版权问题，欢迎反馈，我们会认真处理。</p>
+    <form id="reportForm">
+      <div class="field"><label for="rType">问题类型</label><input id="rType" placeholder="例如：播放异常"></div>
+      <div class="field"><label for="rDetail">详细描述</label><textarea id="rDetail" rows="3" placeholder="请描述具体情况"></textarea></div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mobileNav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var pool = ['溪谷四季 自然影像','手作木勺 教程','城市边缘 自然观察','剪辑师老周 声音设计','冬野影像企划','林间漫步 正念徒步'];
+  function runSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchHint.textContent = '试试搜索：溪谷、手作、城市观察、剪辑教程';
+      searchHint.classList.add('on');
+      return;
+    }
+    var hit = pool.filter(function(s){ return s.indexOf(q) !== -1; });
+    if(hit.length){
+      searchHint.innerHTML = '为你找到相关内容：<b style="color:#2f5c41">' + hit[0] + '</b>';
+    }else{
+      searchHint.textContent = '暂无完全匹配内容，已为你推荐「冬野影像企划」相关片单';
+    }
+    searchHint.classList.add('on');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()){ searchHint.classList.remove('on'); } });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ searchHint.classList.remove('on'); }
+  });
+
+  /* like / save */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      like.classList.toggle('liked');
+      var n = like.querySelector('.n');
+      if(n){
+        if(like.classList.contains('liked')){ n.textContent = '5.3万'; showToast('已点赞，感谢支持'); }
+        else { n.textContent = '5.2万'; showToast('已取消点赞'); }
+      }
+      return;
+    }
+    var save = e.target.closest('[data-save]');
+    if(save){
+      save.classList.toggle('saved');
+      showToast(save.classList.contains('saved') ? '已收藏到我的片单' : '已取消收藏');
+      return;
+    }
+    var mini = e.target.closest('[data-like-mini]');
+    if(mini){
+      var m = mini.textContent.match(/\d+/);
+      var v = m ? parseInt(m[0],10) : 0;
+      mini.textContent = '有用 ' + (v+1);
+      showToast('感谢反馈');
+    }
+  });
+
+  /* modal open/close */
+  var activeMask = null;
+  function openModal(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    el.classList.add('open');
+    activeMask = el;
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAll(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    document.body.style.overflow = '';
+    activeMask = null;
+  }
+  document.addEventListener('click', function(e){
+    var op = e.target.closest('[data-open]');
+    if(op){ openModal(op.getAttribute('data-open')); return; }
+    if(e.target.closest('[data-close]') || e.target.classList.contains('modal-mask')){ closeAll(); }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeAll(); } });
+
+  /* copy link */
+  document.addEventListener('click', function(e){
+    var cp = e.target.closest('[data-copy]');
+    if(cp){
+      var text = '老狼仙踪林官方网站 · 51大豆原创高清影像';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动选择'); });
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+      return;
+    }
+    var st = e.target.closest('[data-share-toast]');
+    if(st){ showToast('已生成' + st.getAttribute('data-share-toast') + '分享内容'); }
+  });
+
+  /* author modal */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-author]');
+    if(!a) return;
+    var parts = a.getAttribute('data-author').split('|');
+    document.getElementById('authorModalTitle').textContent = parts[0] + ' · 创作者档案';
+    document.getElementById('authorMain').textContent = parts[1] || '';
+    document.getElementById('authorStats').textContent = parts[2] || '';
+    document.getElementById('authorBio').textContent = parts[3] || '';
+    openModal('authorModal');
+  });
+
+  /* forms */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    showToast('投稿已提交，编辑将在 5 个工作日内反馈');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    showToast('反馈已收到，感谢你的帮助');
+    this.reset();
+  });
+  document.getElementById('commentForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('newComment');
+    var v = input.value.trim();
+    if(!v){ showToast('请先写下评论内容'); return; }
+    var list = document.getElementById('commentList');
+    var d = document.createElement('div');
+    d.className = 'cmt';
+    d.innerHTML = '<div class="head"><span class="avatar" style="background:#2f5c41">我</span><span class="who">我</span><span class="when">刚刚</span></div><p></p>';
+    d.querySelector('p').textContent = v;
+    list.appendChild(d);
+    input.value = '';
+    showToast('评论已发布');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  /* number count */
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var target = parseInt(el.getAttribute('data-count'),10);
+    var cur = 0;
+    var step = Math.max(1, Math.round(target/38));
+    var t = setInterval(function(){
+      cur += step;
+      if(cur >= target){ cur = target; clearInterval(t); }
+      el.textContent = cur;
+    }, 28);
+  });
+})();
+</script>
+</body>
+  </html>
